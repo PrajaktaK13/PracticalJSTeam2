@@ -273,7 +273,7 @@ let text = "Java is good. Java is powerful. Java is popular.";
 
 // Replace every "Java" with "JavaScript"
 
-console.log(text.replaceAll("Java","JavaScript"));
+console.log(text.replace("Java","JavaScript"));
 
 // split sentence in to words
 

@@ -370,6 +370,29 @@ for(let i=3; i>=1; i--){
   console.log(row11);
 }
 
+/*
+ 1
+ 01
+ 101
+ 0101
+ 10101
+*/
+
+let row10;
+
+for(let i=1; i<=5; i++){
+    row10 = " ";
+    for(let j=1; j<=i; j++){
+        if((i%2!==0 && j%2!==0) || (i%2===0 && j%2===0) ){
+            row10=row10+"1";
+        }
+        else{
+            row10=row10+"0";
+        }
+    }
+    console.log(row10);
+}
+
 
 
  
